@@ -18,7 +18,7 @@ def processar_pacote(pacote):
         print(payload.decode("utf-8", errors="replace"))
     elif PORTA_HTTPS in (tcp.sport, tcp.dport):
         print(f"\n[HTTPS - CRIPTOGRAFADO] {ip.src}:{tcp.sport} -> {ip.dst}:{tcp.dport}")
-        print(f"Hex ({len(payload)} bytes): {payload[:80].hex(' ')}")
+        print(payload.decode("utf-8", errors="replace"))
 
 
 if __name__ == "__main__":
